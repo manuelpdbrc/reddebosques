@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Red de Bosques | Fundación para la Conservación</title>
+    <meta name="description" content="Red de Bosques es una fundación dedicada a la conservación de ecosistemas forestales y la protección de la biodiversidad para las generaciones futuras.">
+    <meta name="keywords" content="conservación, bosques, reforestación, medio ambiente, biodiversidad, fundación">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <!-- ========== HEADER ========== -->
+    <header id="header">
+        <nav class="navbar" id="navbar">
+            <a href="#" class="logo" aria-label="Red de Bosques - Inicio">
+                <svg class="logo-icon" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M18 3C18 3 6 14 6 22c0 5.5 5.4 8.5 12 11 6.6-2.5 12-5.5 12-11C30 14 18 3 18 3z" fill="url(#lg1)"/>
+                    <path d="M18 12v20M18 16l-5.5 4.5M18 21l5.5 4M18 25.5l-4 3" stroke="#0a120a" stroke-width="1.4" stroke-linecap="round" fill="none" opacity="0.5"/>
+                    <defs>
+                        <linearGradient id="lg1" x1="6" y1="3" x2="30" y2="33">
+                            <stop offset="0%" stop-color="#6dbe7a"/>
+                            <stop offset="100%" stop-color="#2d7a3a"/>
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <span class="logo-text">RED DE BOSQUES</span>
+            </a>
+
+            <div class="nav-links" id="navLinks">
+                <a href="#manifiesto" class="nav-link">
+                    <span class="lang-es">Manifiesto</span>
+                    <span class="lang-en">Manifesto</span>
+                </a>
+                <a href="#equipo" class="nav-link">
+                    <span class="lang-es">Equipo</span>
+                    <span class="lang-en">Team</span>
+                </a>
+                <a href="#programas" class="nav-link">
+                    <span class="lang-es">Programas</span>
+                    <span class="lang-en">Programs</span>
+                </a>
+                <a href="#donaciones" class="nav-link">
+                    <span class="lang-es">Donaciones</span>
+                    <span class="lang-en">Donations</span>
+                </a>
+                <a href="#contacto" class="nav-link">
+                    <span class="lang-es">Contacto</span>
+                    <span class="lang-en">Contact</span>
+                </a>
+            </div>
+
+            <div class="nav-actions">
+                <button class="lang-toggle" id="langToggle" aria-label="Switch language">
+                    <span class="lang-toggle-label">EN</span>
+                </button>
+                <button class="mobile-toggle" id="mobileToggle" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ========== HERO — FOREST CYCLE ========== -->
+    <section id="hero" class="hero">
+        <div class="hero-slides">
+            <div class="hero-slide active" data-stage="healthy"></div>
+            <div class="hero-slide" data-stage="fire"></div>
+            <div class="hero-slide" data-stage="burnt"></div>
+            <div class="hero-slide" data-stage="regrowth"></div>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-stage-indicator">
+            <div class="stage-dot active" data-index="0"></div>
+            <div class="stage-dot" data-index="1"></div>
+            <div class="stage-dot" data-index="2"></div>
+            <div class="stage-dot" data-index="3"></div>
+        </div>
+        <div class="hero-content">
+            <p class="hero-tagline">
+                <span class="lang-es">Fundación para la Conservación</span>
+                <span class="lang-en">Conservation Foundation</span>
+            </p>
+            <h1 class="hero-title">
+                <span class="lang-es">El bosque cae. El bosque<br><em>renace.</em></span>
+                <span class="lang-en">The forest falls. The forest<br><em>rises again.</em></span>
+            </h1>
+            <p class="hero-subtitle">
+                <span class="lang-es">Cada ciclo de destrucción es una oportunidad para la renovación. Sé parte del cambio.</span>
+                <span class="lang-en">Every cycle of destruction is an opportunity for renewal. Be part of the change.</span>
+            </p>
+            <a href="#manifiesto" class="btn btn-primary hero-cta">
+                <span class="lang-es">Descubrí nuestra misión</span>
+                <span class="lang-en">Discover our mission</span>
+                <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+            </a>
+        </div>
+        <div class="scroll-indicator" aria-hidden="true">
+            <div class="scroll-mouse">
+                <div class="scroll-dot"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== MANIFIESTO ========== -->
+    <section id="manifiesto" class="section section--manifesto">
+        <div class="section-divider">
+            <svg viewBox="0 0 1440 80" preserveAspectRatio="none">
+                <path d="M0,40 C320,80 520,0 720,40 C920,80 1120,10 1440,50 L1440,80 L0,80 Z" fill="var(--bg-section-alt)"/>
+            </svg>
+        </div>
+        <div class="container">
+            <div class="manifesto-wrapper reveal">
+                <span class="section-label">
+                    <span class="lang-es">Nuestro Manifiesto</span>
+                    <span class="lang-en">Our Manifesto</span>
+                </span>
+                <h2 class="manifesto-title">
+                    <span class="lang-es">El futuro de los bosques<br>está en tus manos</span>
+                    <span class="lang-en">The future of forests<br>is in your hands</span>
+                </h2>
+                <div class="manifesto-text">
+                    <blockquote class="manifesto-quote reveal">
+                        <span class="lang-es">"Cada árbol que cae es una promesa rota al futuro. Cada bosque que arde es el testamento de nuestra indiferencia. Pero cada semilla que plantamos es un acto de fe — un compromiso con las generaciones que aún no han nacido."</span>
+                        <span class="lang-en">"Every tree that falls is a broken promise to the future. Every forest that burns is a testament to our indifference. But every seed we plant is an act of faith — a commitment to the generations yet to be born."</span>
+                    </blockquote>
+                    <p class="reveal">
+                        <span class="lang-es">En Red de Bosques creemos que la conservación no es responsabilidad de unos pocos — es el deber sagrado de toda la humanidad. Nos levantamos cada mañana con la convicción de que un mundo más verde es posible, pero solo si actuamos ahora, juntos, con determinación inquebrantable.</span>
+                        <span class="lang-en">At Red de Bosques, we believe that conservation is not the responsibility of a few — it is the sacred duty of all humanity. We rise each morning with the conviction that a greener world is possible, but only if we act now, together, with unwavering determination.</span>
+                    </p>
+                    <p class="manifesto-cta reveal">
+                        <span class="lang-es"><strong>No estamos aquí para observar. Estamos aquí para actuar.</strong><br>¿Y vos?</span>
+                        <span class="lang-en"><strong>We are not here to watch. We are here to act.</strong><br>Are you?</span>
+                    </p>
+                </div>
+            </div>
+
+            <div class="stats-grid reveal">
+                <div class="stat-card">
+                    <span class="stat-number" data-target="15000">0</span>
+                    <span class="stat-suffix">+</span>
+                    <span class="stat-label">
+                        <span class="lang-es">Hectáreas restauradas</span>
+                        <span class="lang-en">Hectares restored</span>
+                    </span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number" data-target="120">0</span>
+                    <span class="stat-suffix">+</span>
+                    <span class="stat-label">
+                        <span class="lang-es">Comunidades involucradas</span>
+                        <span class="lang-en">Communities involved</span>
+                    </span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number" data-target="8">0</span>
+                    <span class="stat-suffix"></span>
+                    <span class="stat-label">
+                        <span class="lang-es">Países con proyectos</span>
+                        <span class="lang-en">Countries with projects</span>
+                    </span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number" data-target="50000">0</span>
+                    <span class="stat-suffix">+</span>
+                    <span class="stat-label">
+                        <span class="lang-es">Árboles plantados</span>
+                        <span class="lang-en">Trees planted</span>
+                    </span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== EQUIPO ========== -->
+    <section id="equipo" class="section section--team">
+        <div class="container">
+            <span class="section-label reveal">
+                <span class="lang-es">Nuestro Equipo</span>
+                <span class="lang-en">Our Team</span>
+            </span>
+            <h2 class="section-title reveal">
+                <span class="lang-es">Las personas detrás<br>de la misión</span>
+                <span class="lang-en">The people behind<br>the mission</span>
+            </h2>
+
+            <div class="team-grid">
+                <!-- Presidente -->
+                <div class="team-card reveal">
+                    <div class="team-photo">
+                        <img src="img/team-presidente.png" alt="Dr. Alejandro Mendoza Ríos" loading="lazy">
+                    </div>
+                    <div class="team-info">
+                        <h3 class="team-name">Dr. Alejandro Mendoza Ríos</h3>
+                        <span class="team-role">
+                            <span class="lang-es">Presidente</span>
+                            <span class="lang-en">President</span>
+                        </span>
+                        <p class="team-bio">
+                            <span class="lang-es">Ecólogo con más de 25 años de experiencia en conservación de ecosistemas tropicales. Ex asesor de la ONU en biodiversidad y fundador de Red de Bosques en 2015. Su visión ha guiado la restauración de más de 15.000 hectáreas en América Latina.</span>
+                            <span class="lang-en">Ecologist with over 25 years of experience in tropical ecosystem conservation. Former UN advisor on biodiversity and founder of Red de Bosques in 2015. His vision has guided the restoration of over 15,000 hectares across Latin America.</span>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Vicepresidenta -->
+                <div class="team-card reveal">
+                    <div class="team-photo">
+                        <img src="img/team-vicepresidenta.png" alt="Ing. Carolina Vásquez Torres" loading="lazy">
+                    </div>
+                    <div class="team-info">
+                        <h3 class="team-name">Ing. Carolina Vásquez Torres</h3>
+                        <span class="team-role">
+                            <span class="lang-es">Vicepresidenta</span>
+                            <span class="lang-en">Vice President</span>
+                        </span>
+                        <p class="team-bio">
+                            <span class="lang-es">Ingeniera forestal y especialista en restauración de ecosistemas degradados. Ha liderado proyectos de reforestación en 12 países y es autora de múltiples publicaciones científicas sobre recuperación de suelos y biodiversidad nativa.</span>
+                            <span class="lang-en">Forest engineer and specialist in degraded ecosystem restoration. She has led reforestation projects in 12 countries and authored multiple scientific publications on soil recovery and native biodiversity.</span>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Secretario -->
+                <div class="team-card reveal">
+                    <div class="team-photo team-photo--placeholder" style="--avatar-hue: 140;">
+                        <span class="team-initials">MS</span>
+                    </div>
+                    <div class="team-info">
+                        <h3 class="team-name">Lic. Martín Soler Gutiérrez</h3>
+                        <span class="team-role">
+                            <span class="lang-es">Secretario</span>
+                            <span class="lang-en">Secretary</span>
+                        </span>
+                        <p class="team-bio">
+                            <span class="lang-es">Abogado ambientalista y experto en políticas de conservación. Ha participado en la redacción de legislación ambiental clave en Argentina, Colombia y Costa Rica. Coordina las alianzas institucionales de la fundación.</span>
+                            <span class="lang-en">Environmental lawyer and expert in conservation policy. He has participated in drafting key environmental legislation in Argentina, Colombia, and Costa Rica. He coordinates the foundation's institutional partnerships.</span>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Tesorera -->
+                <div class="team-card reveal">
+                    <div class="team-photo team-photo--placeholder" style="--avatar-hue: 35;">
+                        <span class="team-initials">IF</span>
+                    </div>
+                    <div class="team-info">
+                        <h3 class="team-name">Mag. Isabel Fernández Mora</h3>
+                        <span class="team-role">
+                            <span class="lang-es">Tesorera</span>
+                            <span class="lang-en">Treasurer</span>
+                        </span>
+                        <p class="team-bio">
+                            <span class="lang-es">Economista ambiental con MBA en finanzas sostenibles. Especialista en gestión de fondos internacionales para conservación. Administra los recursos de la fundación y ha asegurado financiamiento de organismos multilaterales por más de USD 3 millones.</span>
+                            <span class="lang-en">Environmental economist with an MBA in sustainable finance. Specialist in international conservation fund management. She manages the foundation's resources and has secured over USD 3 million in funding from multilateral organizations.</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== PROGRAMAS ========== -->
+    <section id="programas" class="section section--programs">
+        <div class="section-divider">
+            <svg viewBox="0 0 1440 80" preserveAspectRatio="none">
+                <path d="M0,60 C200,20 400,70 600,30 C800,0 1100,60 1440,20 L1440,80 L0,80 Z" fill="var(--bg-section-alt)"/>
+            </svg>
+        </div>
+        <div class="container">
+            <span class="section-label reveal">
+                <span class="lang-es">Nuestros Programas</span>
+                <span class="lang-en">Our Programs</span>
+            </span>
+            <h2 class="section-title reveal">
+                <span class="lang-es">Iniciativas que<br>transforman realidades</span>
+                <span class="lang-en">Initiatives that<br>transform realities</span>
+            </h2>
+
+            <div class="programs-grid">
+                <!-- Programa 1 -->
+                <div class="program-card reveal" id="prog-reforestacion">
+                    <div class="program-image" style="background-image: url('img/forest-regrowth.png');">
+                        <div class="program-badge">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22c4-3 8-6 8-11a8 8 0 10-16 0c0 5 4 8 8 11z"/><circle cx="12" cy="11" r="3"/></svg>
+                        </div>
+                    </div>
+                    <div class="program-content">
+                        <h3 class="program-title">
+                            <span class="lang-es">Reforestación Activa</span>
+                            <span class="lang-en">Active Reforestation</span>
+                        </h3>
+                        <p class="program-desc">
+                            <span class="lang-es">Programa comunitario de reforestación que involucra a comunidades locales en la plantación y cuidado de especies nativas. Desde 2016, hemos restaurado más de 8.000 hectáreas en zonas degradadas de Argentina, Colombia y Brasil.</span>
+                            <span class="lang-en">Community-based reforestation program that involves local communities in planting and caring for native species. Since 2016, we have restored over 8,000 hectares in degraded areas of Argentina, Colombia, and Brazil.</span>
+                        </p>
+                        <a href="docs/programa-reforestacion.pdf" download class="btn btn-outline program-download">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+                            <span class="lang-es">Descargar programa</span>
+                            <span class="lang-en">Download program</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Programa 2 -->
+                <div class="program-card reveal" id="prog-educacion">
+                    <div class="program-image" style="background-image: url('img/forest-healthy.png');">
+                        <div class="program-badge">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2zM22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z"/></svg>
+                        </div>
+                    </div>
+                    <div class="program-content">
+                        <h3 class="program-title">
+                            <span class="lang-es">Aulas Verdes</span>
+                            <span class="lang-en">Green Classrooms</span>
+                        </h3>
+                        <p class="program-desc">
+                            <span class="lang-es">Programa de educación ambiental dirigido a escuelas y comunidades rurales. A través de talleres prácticos, senderos interpretativos y materiales didácticos, formamos a la próxima generación de guardianes del medio ambiente.</span>
+                            <span class="lang-en">Environmental education program aimed at schools and rural communities. Through hands-on workshops, interpretive trails, and educational materials, we train the next generation of environmental guardians.</span>
+                        </p>
+                        <a href="docs/programa-aulas-verdes.pdf" download class="btn btn-outline program-download">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+                            <span class="lang-es">Descargar programa</span>
+                            <span class="lang-en">Download program</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Programa 3 -->
+                <div class="program-card reveal" id="prog-fauna">
+                    <div class="program-image" style="background-image: url('img/forest-healthy.png'); background-position: top left;">
+                        <div class="program-badge">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+                        </div>
+                    </div>
+                    <div class="program-content">
+                        <h3 class="program-title">
+                            <span class="lang-es">Guardianes de la Fauna</span>
+                            <span class="lang-en">Wildlife Guardians</span>
+                        </h3>
+                        <p class="program-desc">
+                            <span class="lang-es">Red de monitoreo y protección de fauna silvestre en áreas forestales críticas. Utilizamos tecnología de cámaras trampa, drones y ciencia ciudadana para registrar, proteger y estudiar especies amenazadas en tiempo real.</span>
+                            <span class="lang-en">Monitoring and protection network for wildlife in critical forest areas. We use camera trap technology, drones, and citizen science to record, protect, and study threatened species in real time.</span>
+                        </p>
+                        <a href="docs/programa-guardianes-fauna.pdf" download class="btn btn-outline program-download">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+                            <span class="lang-es">Descargar programa</span>
+                            <span class="lang-en">Download program</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== DONACIONES ========== -->
+    <section id="donaciones" class="section section--donations">
+        <div class="container">
+            <span class="section-label reveal">
+                <span class="lang-es">Hacé tu aporte</span>
+                <span class="lang-en">Make your contribution</span>
+            </span>
+            <h2 class="section-title reveal">
+                <span class="lang-es">Tu donación protege<br>los bosques del mundo</span>
+                <span class="lang-en">Your donation protects<br>the world's forests</span>
+            </h2>
+            <p class="section-subtitle reveal">
+                <span class="lang-es">Cada aporte, sin importar su tamaño, se convierte en árboles plantados, comunidades capacitadas y ecosistemas protegidos.</span>
+                <span class="lang-en">Every contribution, no matter its size, becomes planted trees, trained communities, and protected ecosystems.</span>
+            </p>
+
+            <div class="donation-card reveal">
+                <div class="donation-amounts">
+                    <button class="amount-btn" data-amount="10">
+                        <span class="amount-value">$10</span>
+                        <span class="amount-desc">
+                            <span class="lang-es">5 árboles</span>
+                            <span class="lang-en">5 trees</span>
+                        </span>
+                    </button>
+                    <button class="amount-btn active" data-amount="50">
+                        <span class="amount-value">$50</span>
+                        <span class="amount-desc">
+                            <span class="lang-es">25 árboles</span>
+                            <span class="lang-en">25 trees</span>
+                        </span>
+                    </button>
+                    <button class="amount-btn" data-amount="100">
+                        <span class="amount-value">$100</span>
+                        <span class="amount-desc">
+                            <span class="lang-es">50 árboles</span>
+                            <span class="lang-en">50 trees</span>
+                        </span>
+                    </button>
+                    <button class="amount-btn" data-amount="500">
+                        <span class="amount-value">$500</span>
+                        <span class="amount-desc">
+                            <span class="lang-es">250 árboles</span>
+                            <span class="lang-en">250 trees</span>
+                        </span>
+                    </button>
+                </div>
+
+                <form class="donation-form" id="donationForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="donorName">
+                                <span class="lang-es">Nombre completo</span>
+                                <span class="lang-en">Full name</span>
+                            </label>
+                            <input type="text" id="donorName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="donorCountry">
+                                <span class="lang-es">País</span>
+                                <span class="lang-en">Country</span>
+                            </label>
+                            <select id="donorCountry" required>
+                                <option value="">—</option>
+                                <option value="AR">Argentina</option>
+                                <option value="BO">Bolivia</option>
+                                <option value="BR">Brasil</option>
+                                <option value="CL">Chile</option>
+                                <option value="CO">Colombia</option>
+                                <option value="CR">Costa Rica</option>
+                                <option value="EC">Ecuador</option>
+                                <option value="SV">El Salvador</option>
+                                <option value="GT">Guatemala</option>
+                                <option value="HN">Honduras</option>
+                                <option value="MX">México</option>
+                                <option value="NI">Nicaragua</option>
+                                <option value="PA">Panamá</option>
+                                <option value="PY">Paraguay</option>
+                                <option value="PE">Perú</option>
+                                <option value="DO">República Dominicana</option>
+                                <option value="UY">Uruguay</option>
+                                <option value="VE">Venezuela</option>
+                                <option value="US">Estados Unidos</option>
+                                <option value="ES">España</option>
+                                <option value="OTHER">
+                                    <span class="lang-es">Otro</span>
+                                    <span class="lang-en">Other</span>
+                                </option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="donorEmail">
+                                <span class="lang-es">Correo electrónico</span>
+                                <span class="lang-en">Email address</span>
+                            </label>
+                            <input type="email" id="donorEmail" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="donorPhone">
+                                <span class="lang-es">Teléfono</span>
+                                <span class="lang-en">Phone</span>
+                            </label>
+                            <input type="tel" id="donorPhone">
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-donate" id="donateBtn">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+                        <span class="lang-es">Donar <span class="donate-amount-label">$50</span> USD</span>
+                        <span class="lang-en">Donate <span class="donate-amount-label">$50</span> USD</span>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CONTACTO ========== -->
+    <section id="contacto" class="section section--contact">
+        <div class="section-divider">
+            <svg viewBox="0 0 1440 80" preserveAspectRatio="none">
+                <path d="M0,30 C240,70 480,10 720,50 C960,90 1200,20 1440,60 L1440,80 L0,80 Z" fill="var(--bg-section-alt)"/>
+            </svg>
+        </div>
+        <div class="container">
+            <span class="section-label reveal">
+                <span class="lang-es">Contacto</span>
+                <span class="lang-en">Contact</span>
+            </span>
+            <h2 class="section-title reveal">
+                <span class="lang-es">¿Querés sumarte?<br>Escribinos.</span>
+                <span class="lang-en">Want to join us?<br>Get in touch.</span>
+            </h2>
+
+            <div class="contact-wrapper reveal">
+                <form class="contact-form" id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="contactName">
+                                <span class="lang-es">Nombre</span>
+                                <span class="lang-en">Name</span>
+                            </label>
+                            <input type="text" id="contactName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactEmail">
+                                <span class="lang-es">Correo electrónico</span>
+                                <span class="lang-en">Email</span>
+                            </label>
+                            <input type="email" id="contactEmail" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="contactSubject">
+                            <span class="lang-es">Asunto</span>
+                            <span class="lang-en">Subject</span>
+                        </label>
+                        <input type="text" id="contactSubject" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="contactMessage">
+                            <span class="lang-es">Mensaje</span>
+                            <span class="lang-en">Message</span>
+                        </label>
+                        <textarea id="contactMessage" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                        <span class="lang-es">Enviar mensaje</span>
+                        <span class="lang-en">Send message</span>
+                    </button>
+                </form>
+
+                <div class="contact-info">
+                    <div class="contact-info-card">
+                        <h4>
+                            <span class="lang-es">Información de contacto</span>
+                            <span class="lang-en">Contact information</span>
+                        </h4>
+                        <ul>
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                                <span>Av. Libertador 4200, Piso 8<br>Buenos Aires, C1426 — Argentina</span>
+                            </li>
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6A19.79 19.79 0 012.12 4.18 2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+                                <span>+54 11 5032-8700</span>
+                            </li>
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                                <span>contacto@reddebosques.org</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer id="footer" class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <svg class="logo-icon" viewBox="0 0 36 36" fill="none">
+                            <path d="M18 3C18 3 6 14 6 22c0 5.5 5.4 8.5 12 11 6.6-2.5 12-5.5 12-11C30 14 18 3 18 3z" fill="url(#lg2)"/>
+                            <path d="M18 12v20M18 16l-5.5 4.5M18 21l5.5 4M18 25.5l-4 3" stroke="#0a120a" stroke-width="1.4" stroke-linecap="round" fill="none" opacity="0.5"/>
+                            <defs>
+                                <linearGradient id="lg2" x1="6" y1="3" x2="30" y2="33">
+                                    <stop offset="0%" stop-color="#6dbe7a"/>
+                                    <stop offset="100%" stop-color="#2d7a3a"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                        <span class="logo-text">RED DE BOSQUES</span>
+                    </a>
+                    <p class="footer-desc">
+                        <span class="lang-es">Fundación para la conservación de ecosistemas forestales y la protección de la biodiversidad.</span>
+                        <span class="lang-en">Foundation for the conservation of forest ecosystems and the protection of biodiversity.</span>
+                    </p>
+                </div>
+                <div class="footer-links">
+                    <h4>
+                        <span class="lang-es">Enlaces</span>
+                        <span class="lang-en">Links</span>
+                    </h4>
+                    <a href="#manifiesto"><span class="lang-es">Manifiesto</span><span class="lang-en">Manifesto</span></a>
+                    <a href="#equipo"><span class="lang-es">Equipo</span><span class="lang-en">Team</span></a>
+                    <a href="#programas"><span class="lang-es">Programas</span><span class="lang-en">Programs</span></a>
+                    <a href="#donaciones"><span class="lang-es">Donaciones</span><span class="lang-en">Donations</span></a>
+                </div>
+                <div class="footer-contact">
+                    <h4>
+                        <span class="lang-es">Contacto</span>
+                        <span class="lang-en">Contact</span>
+                    </h4>
+                    <p>Av. Libertador 4200, Piso 8<br>Buenos Aires, C1426<br>Argentina</p>
+                    <p>+54 11 5032-8700</p>
+                    <p>contacto@reddebosques.org</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 Red de Bosques.
+                    <span class="lang-es">Todos los derechos reservados.</span>
+                    <span class="lang-en">All rights reserved.</span>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast notification -->
+    <div class="toast" id="toast">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+        <span id="toastMsg"></span>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
